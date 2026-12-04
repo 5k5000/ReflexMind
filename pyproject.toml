@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77", "packaging>=24.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reflexmind-flashinfer"
+version = "0.1.0"
+description = "Concurrent event handling with a live Primary Generator KV cache and FlashInfer"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+  "vllm==0.32.0",
+  "flashinfer-python==0.7.0.post1",
+  "transformers==5.19.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
